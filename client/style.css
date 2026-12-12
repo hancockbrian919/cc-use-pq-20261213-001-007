@@ -1,0 +1,131 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f4f3ed;
+  color: #142e36;
+  font: 16px/1.6 system-ui;
+}
+header,
+main,
+.row,
+form {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+header {
+  justify-content: space-between;
+  background: #123540;
+  color: white;
+  padding: 16px 5%;
+  font-size: 21px;
+}
+main {
+  margin: 2% auto;
+  width: 92%;
+  max-width: 1400px;
+  align-items: start;
+}
+aside,
+section {
+  padding: 21px;
+  background: white;
+  border-radius: 12px;
+  min-width: 0;
+}
+aside {
+  width: 285px;
+}
+section {
+  flex: 1;
+  overflow: auto;
+}
+button,
+select,
+input {
+  border: 1px solid #bccfcc;
+  font: inherit;
+  padding: 7px 12px;
+  background: white;
+  border-radius: 6px;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+  background: #14655f;
+  color: white;
+}
+button:disabled {
+  opacity: 0.5;
+}
+button:hover {
+  background: #154654;
+  color: white;
+}
+#list button {
+  background: #f2f6f4;
+  color: #103a3a;
+  width: 100%;
+  margin-bottom: 6px;
+  text-align: left;
+}
+#list button[aria-current="true"] {
+  background: #ffda91;
+}
+small {
+  display: block;
+}
+label {
+  display: grid;
+}
+input {
+  max-width: 100%;
+}
+th,
+td {
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+  padding: 7px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+p[role] {
+  color: #924312;
+}
+svg {
+  width: 100%;
+  min-width: 400px;
+}
+details {
+  margin: 14px 0;
+}
+summary {
+  cursor: pointer;
+}
+h1,
+h2 {
+  margin: 0 0 0.65em;
+}
+form {
+  padding: 16px;
+  background: #f2f6f4;
+}
+form button {
+  align-self: end;
+}
+@media (max-width: 740px) {
+  aside,
+  section {
+    flex: auto;
+    width: 100%;
+  }
+  #list {
+    max-height: 190px;
+    overflow: auto;
+  }
+}

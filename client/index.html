@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <title>转产试排室</title
+  ><link rel="stylesheet" href="/style.css" />
+  <header>
+    <strong>转产试排室</strong><button id="joint">联排</button><button id="orders">承诺簿</button>
+  </header>
+  <main>
+    <aside>
+      <h2>需求队列</h2>
+      <input
+        id="find"
+        type="search"
+        placeholder="编号或工艺"
+        aria-label="搜索"
+      />
+      <p id="count"></p>
+      <div id="list"></div>
+      <button id="more">展开更多</button>
+    </aside>
+    <section>
+      <p role="status"></p>
+      <article>
+        <h1>选择一份需求</h1>
+        试排不会占用工位。确认前请核对批量和交期。
+      </article>
+    </section>
+  </main>
+  <script type="module" src="ENTRY_JS"></script>
+</html>
